@@ -54,8 +54,8 @@
     .photo-wrap::after { content: ""; }
 
     section { padding: 2.5rem 0; border-top: 1px solid var(--line); }
-    h2 { font-family: var(--mono); font-weight: 500; font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--green); margin: 0.35rem 0 0; }
-    .idx { color: var(--muted); margin-right: 0.5rem; }
+    h2 { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: clamp(2rem, 4.5vw, 2.6rem); line-height: 1.05; letter-spacing: -0.02em; margin: 0; }
+    h2 em { font-style: italic; color: var(--green); }
     .cols { display: grid; gap: 2rem; }
     @media (min-width: 760px) { .cols { grid-template-columns: 200px 1fr; gap: 3rem; } }
     p { margin: 0 0 1rem; }
@@ -71,8 +71,8 @@
     .btn {
       display: inline-block; padding: 0.65rem 1.1rem; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 0.95rem;
     }
-    .btn-primary { background: var(--green); color: var(--cream); }
-    .btn-primary:hover { background: #1d4530; }
+    .btn-primary { background: var(--ink); color: var(--cream); }
+    .btn-primary:hover { background: var(--green); }
     .btn-ghost { border: 1.5px solid var(--ink); color: var(--ink); }
     .btn-ghost:hover { background: var(--ink); color: var(--cream); }
     .accent { display: inline-block; width: 2.5rem; height: 0.35rem; background: var(--amber); border-radius: 2px; margin-bottom: 1rem; }
@@ -87,10 +87,10 @@
       <nav>
         <a class="name" href="#top">(Annie) Quan Boi Luu</a>
         <ul>
-          <li><a href="#about">[ About ]</a></li>
-          <li><a href="#experience">[ Experience ]</a></li>
-          <li><a href="#education">[ Education ]</a></li>
-          <li><a href="#contact">[ Contact ]</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </nav>
     </div>
@@ -116,7 +116,7 @@
     <div class="wrap">
       <section id="about">
         <div class="cols">
-          <h2><span class="idx">01</span>[ About ]</h2>
+          <h2>About <em>me</em></h2>
           <div>
             <p>I'm looking to grow in a role that blends data with marketing or events.</p>
             <p>Outside of class, I'm always hunting down new boba and matcha spots and trying new restaurants, which is basically informal market research. When I want to slow down, I build LEGO sets, especially the Architecture and Botanical Garden lines. I enjoy the patience and detail they take, and watching a pile of pieces become something finished.</p>
@@ -126,7 +126,7 @@
 
       <section id="experience">
         <div class="cols">
-          <h2><span class="idx">02</span>[ Experience ]</h2>
+          <h2><em>Experience</em></h2>
           <div>
             <h3>Event Marketing, The Christkindlmarket</h3>
             <p class="meta">German American Chamber of Commerce of the Midwest, Inc. &middot; Chicago, IL &middot; May 2025 to May 2026</p>
@@ -162,7 +162,7 @@
 
       <section id="education">
         <div class="cols">
-          <h2><span class="idx">03</span>[ Education ]</h2>
+          <h2>Edu<em>cation</em></h2>
           <ul class="edu">
             <li><strong>M.S. in Business Analytics</strong>University of Illinois Urbana-Champaign &middot; Expected December 2027</li>
             <li><strong>B.S. in Marketing</strong>University of Illinois Chicago &middot; Minor in Business Analytics &middot; Concentrations in Digital Marketing and Promotions, and Innovation and Design Thinking &middot; 2021 to 2025</li>
@@ -172,7 +172,7 @@
 
       <section id="contact">
         <div class="cols">
-          <h2><span class="idx">04</span>[ Contact ]</h2>
+          <h2>Let&rsquo;s <em>connect</em></h2>
           <div>
             <p>Want to talk about a role that blends data with marketing or events? I'd love to hear from you.</p>
             <div class="contact">
