@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Invest $140,000 Now, or Spread It Out? | (Annie) Quan Boi Luu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#2a1b15; --green:#26583b; --amber:#e69d37; --blue:#96b7d6; --cream:#fbf8f0; --muted:#6b5a51; --line:#e6dfd1; --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif; font-size:1.0625rem; line-height:1.65; color:var(--ink); background:var(--cream); overflow-wrap:break-word; }
+    a { color:var(--green); }
+    img { max-width:100%; height:auto; }
+    .wrap { max-width:900px; margin:0 auto; padding:0 1.25rem; }
+    header { border-bottom:1px solid var(--line); background:#fff; }
+    nav { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.5rem 1rem; padding:1rem 0; }
+    nav a { color:var(--ink); text-decoration:none; font-size:.95rem; }
+    nav a.name { font-weight:600; }
+    nav a:hover { color:var(--green); }
+    .eyebrow { font-family:var(--mono); font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:var(--green); margin:2.25rem 0 .75rem; }
+    h1 { font-family:"Fraunces",Georgia,serif; font-weight:500; font-size:clamp(2rem,6vw,3.2rem); line-height:1.08; letter-spacing:-.02em; margin:0 0 .75rem; }
+    .sub { font-size:1.2rem; color:var(--muted); margin:0 0 1rem; }
+    .meta { font-size:.95rem; color:var(--muted); margin:0 0 1.5rem; }
+    .headline { font-family:"Fraunces",Georgia,serif; font-size:1.4rem; line-height:1.35; border-left:4px solid var(--amber); padding:.25rem 0 .25rem 1rem; margin:1.5rem 0 0; }
+    section { padding:2.25rem 0; border-top:1px solid var(--line); }
+    h2 { font-family:"Fraunces",Georgia,serif; font-weight:400; font-size:clamp(1.8rem,4.5vw,2.4rem); line-height:1.1; letter-spacing:-.02em; margin:0 0 1rem; }
+    h2 em { font-style:italic; color:var(--green); }
+    h3 { font-family:"Fraunces",Georgia,serif; font-weight:500; font-size:1.35rem; line-height:1.25; margin:2rem 0 .75rem; }
+    h4 { font-size:1rem; margin:1.25rem 0 .5rem; }
+    p { margin:0 0 1rem; }
+    ul, ol { padding-left:1.25rem; margin:0 0 1rem; }
+    li { margin-bottom:.45rem; }
+    .stats { display:grid; grid-template-columns:1fr; gap:.9rem; margin-top:1.25rem; }
+    @media (min-width:600px) { .stats { grid-template-columns:repeat(2,1fr); } }
+    @media (min-width:880px) { .stats { grid-template-columns:repeat(4,1fr); } }
+    .stat { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.1rem 1rem; }
+    .stat b { display:block; font-family:"Fraunces",Georgia,serif; font-weight:500; font-size:1.9rem; line-height:1.1; color:var(--green); }
+    .stat span { font-size:.92rem; color:var(--muted); }
+    table { width:100%; border-collapse:collapse; margin:1rem 0; font-size:.95rem; }
+    th, td { text-align:left; vertical-align:top; padding:.6rem .6rem .6rem 0; border-bottom:1px solid var(--line); }
+    th { font-family:var(--mono); font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); font-weight:500; }
+    figure { margin:1.5rem 0; }
+    figure img { display:block; width:100%; background:#fff; border:1px solid var(--line); border-radius:10px; }
+    figcaption { font-size:.88rem; color:var(--muted); margin-top:.6rem; line-height:1.5; }
+    .legend { display:flex; flex-wrap:wrap; gap:.4rem 1.1rem; font-size:.92rem; margin:.25rem 0 .6rem; }
+    .legend span::before { content:""; display:inline-block; width:14px; height:4px; border-radius:2px; margin-right:.4rem; vertical-align:middle; background:var(--c); }
+    .chart { margin:1.5rem 0; }
+    .chart svg { display:block; width:100%; height:auto; background:#fff; border:1px solid var(--line); border-radius:10px; }
+    .chart svg .g { stroke:#e4e0d6; stroke-width:1; }
+    .chart svg .coin { stroke:#c0392b; stroke-dasharray:4 4; stroke-width:1; }
+    .chart svg .ax { font-size:13px; fill:var(--muted); font-family:"Hanken Grotesk",sans-serif; }
+    .chart svg .axs { font-size:11px; fill:#9a8b82; font-family:"Hanken Grotesk",sans-serif; }
+    .bar-group { margin-bottom:1rem; }
+    .bar-row { display:grid; grid-template-columns:minmax(0,7.5rem) 1fr 4.2rem; align-items:center; gap:.6rem; margin-bottom:.4rem; font-size:.92rem; }
+    .bar-track { background:#efeadf; border-radius:4px; height:1.1rem; overflow:hidden; }
+    .bar { display:block; height:100%; border-radius:4px; }
+    .bar.o { background:#F5A524; }
+    .bar.b { background:#38BDF8; }
+    .bar-val { font-family:var(--mono); font-weight:500; text-align:right; }
+    .bar-label { color:var(--muted); }
+    @media (max-width:520px) { .bar-row { grid-template-columns:1fr 3.8rem; } .bar-label { grid-column:1 / -1; } .bar-track { grid-column:1; } .bar-val { grid-column:2; grid-row:2; } }
+    .callout { background:#fff; border:1px solid var(--line); border-radius:12px; padding:1.1rem 1.25rem; margin:1.25rem 0; }
+    .callout b { font-family:"Fraunces",Georgia,serif; font-weight:500; font-size:1.3rem; color:var(--green); }
+    .rules li { margin-bottom:.7rem; }
+    .note { font-size:.92rem; color:var(--muted); border-top:1px dashed var(--line); padding-top:1rem; margin-top:1.5rem; }
+    .credits li { font-size:.95rem; }
+    @media (max-width:600px) {
+      table, thead, tbody, tr, td, th { display:block; }
+      thead { display:none; }
+      tr { border-bottom:1px solid var(--line); padding:.4rem 0; }
+      td { border:0; padding:.2rem 0; }
+      td::before { content:attr(data-label); display:block; font-family:var(--mono); font-size:.72rem; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+    }
+    footer { border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; padding:1.25rem 0 2rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="name" href="../index.html">(Annie) Quan Boi Luu</a>
+        <a href="../index.html#work">&larr; Back to work</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <p class="eyebrow">BDI 513 Data Storytelling &middot; Final project &middot; Fall 2026</p>
+      <h1>Invest $140,000 Now, or Spread It Out?</h1>
+      <p class="sub">Lump-sum investing vs. dollar-cost averaging in the U.S., Japan and Hong Kong, 2000&ndash;2026</p>
+      <p class="meta">Gies College of Business, University of Illinois Urbana-Champaign &middot; Presented December 7, 2026 &middot; Group project, Team Hot Pot</p>
+      <p class="headline">Spreading money out works like insurance. A 12-month spread costs little but buys very little protection.</p>
+    </div>
+
+    <div class="wrap">
+      <section>
+        <h2>At a <em>glance</em></h2>
+        <div class="stats">
+          <div class="stat"><b>3.1%</b><span>median cost of spreading $140,000 over 12 months (S&amp;P 500, 203 ten-year windows)</span></div>
+          <div class="stat"><b>&minus;54.7% &rarr; &minus;52.6%</b><span>worst loss, invest now vs. spread over 12 months</span></div>
+          <div class="stat"><b>31.7%</b><span>median 10-year cost of investing monthly over the whole period (S&amp;P 500)</span></div>
+          <div class="stat"><b>0.2%</b><span>median gap between weekly and monthly investing over 10-year windows (range 0.17&ndash;0.24%)</span></div>
+        </div>
+      </section>
+
+      <section>
+        <h2>The <em>question</em></h2>
+        <p>Our decision-maker is &ldquo;Alex,&rdquo; a 30-year-old who retires at 65, has an emergency fund set aside, and has $140,000 to invest this month.</p>
+        <p><strong>Business question:</strong> Should Alex invest it all now (lump sum), or spread it out over time (dollar-cost averaging, DCA)? If spreading out, how often and for how long?</p>
+        <table>
+          <thead><tr><th>Data question</th><th>Measure</th></tr></thead>
+          <tbody>
+            <tr><td data-label="Data question">1. Does buying weekly, monthly or yearly matter?</td><td data-label="Measure">Median gap between DCA plans</td></tr>
+            <tr><td data-label="Data question">2. How much does spreading out cut the worst loss?</td><td data-label="Measure">Lowest value vs. money put in</td></tr>
+            <tr><td data-label="Data question">3. How much ending value does spreading out cost?</td><td data-label="Measure">Median lead of investing at once over 10-year windows</td></tr>
+            <tr><td data-label="Data question">4. Does the answer depend on the market, the starting condition, or the holding period?</td><td data-label="Measure">Share of windows in which one-time wins, with 95% intervals</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Data and <em>methods</em></h2>
+        <p><strong>Data.</strong> Daily closing prices of the S&amp;P 500 (U.S.), Nikkei 225 (Japan) and Hang Seng (Hong Kong), plus JPY/USD and HKD/USD exchange rates, from January 3, 2000 to November 10, 2026, from Wolfram FinancialData. All results are in US dollars, from a U.S. investor&rsquo;s view, and use price indexes. Dividends are excluded except in one sensitivity test.</p>
+        <p><strong>Cleaning.</strong> We removed bad exchange-rate quotes: any quote more than 5% from the median of nearby quotes (for example, HKD quotes of 4.012 and 8.240 per USD, which are impossible under Hong Kong&rsquo;s peg near 7.8). Index days without a quote were filled with the most recent earlier rate.</p>
+        <p><strong>Methods.</strong></p>
+        <ul>
+          <li>Five plans with the same total money: one-time (lump sum), yearly DCA, monthly DCA, weekly DCA, and value averaging (buy more after falls and sell after rises, to stay on a target path).</li>
+          <li>Money-weighted annual return, ending value, and worst paper loss.</li>
+          <li>Rolling windows: every 1-, 3-, 5- and 10-year period starting in any month since 2000.</li>
+          <li>Bull/bear rule: a month is a bear month if the index is at least 20% below its highest month-start level so far.</li>
+          <li>95% intervals from a circular block bootstrap (500 resamples, fixed seed). A difference counts as &ldquo;supported&rdquo; only if each group has 30 or more windows, 2 or more separate episodes, and non-overlapping intervals.</li>
+          <li>A decision test for Alex: $140,000 invested now vs. spread over 12 months, across all 203 ten-year windows in the S&amp;P 500, with uninvested cash counted in wealth.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>What we <em>found</em></h2>
+
+        <h3>The three markets took very different roads</h3>
+        <div class="legend"><span style="--c:#22c55e">S&amp;P 500 (U.S.)</span><span style="--c:#38BDF8">Nikkei 225 (Japan)</span><span style="--c:#a78bfa">Hang Seng (Hong Kong)</span><span style="--c:#f4b6b6">S&amp;P 500 bear-market months (index at least 20% below its peak)</span></div>
+        <figure>
+          <a href="../assets/hotpot/price-2000-2026.png"><img src="../assets/hotpot/price-2000-2026.png" alt="Line chart of $100 invested in January 2000 in the S&amp;P 500, Nikkei 225 and Hang Seng in US dollars, with S&amp;P 500 bear-market months shaded; the S&amp;P 500 rises to about 517, the Nikkei 225 to about 205 and the Hang Seng to about 140." width="1219" height="462" loading="lazy"></a>
+          <figcaption>Value of $100 invested in January 2000, in US dollars. By November 2026 it became $517 (S&amp;P 500), $205 (Nikkei 225) and $140 (Hang Seng). Source: Wolfram FinancialData daily closes, Jan 3 2000&ndash;Nov 10 2026; Team Hot Pot analysis.</figcaption>
+        </figure>
+
+        <h3>Spreading out is insurance</h3>
+        <figure>
+          <a href="../assets/hotpot/insurance-answer.png"><img src="../assets/hotpot/insurance-answer.png" alt="Two bar charts. Left: worst loss &minus;54.7% investing now vs. &minus;52.6% spreading over 12 months, at a median cost of 3.1%. Right: &minus;51.8% one-time vs. &minus;40.3% monthly DCA, at a median 10-year cost of 31.7%." width="1600" height="531" loading="lazy"></a>
+          <figcaption>Worst loss (lowest value vs. money put in) and the median cost of each plan, S&amp;P 500. Left: $140,000 spread over 12 months vs. invested now, across 203 ten-year windows; cash not yet invested counts in wealth. Right: monthly investing over the whole period vs. one-time. The dashed line marks a 50% loss. Source: Wolfram FinancialData; Team Hot Pot analysis.</figcaption>
+        </figure>
+        <p>Investing now ended ahead in 65.5% of the 12-month-spread windows. Its median cost was 3.1% of ending value, and the worst loss moved only from &minus;54.7% to &minus;52.6%.</p>
+        <p>Same test, other markets: the Nikkei 225 cost 1.3%, with its worst loss moving from &minus;67.4% to &minus;59.3%. The Hang Seng cost 2.5%, with its worst loss moving from &minus;60.9% to &minus;51.0%.</p>
+        <p>Monthly investing over the whole period gave real protection but was expensive. In the S&amp;P 500, the worst loss moved from &minus;51.8% (one-time) to &minus;40.3% (monthly DCA), at a median 10-year cost of 31.7%. The Nikkei 225 moved from &minus;64.7% to &minus;37.6% (cost 26.7%), and the Hang Seng from &minus;50.7% to &minus;31.5% (cost 12.9%).</p>
+
+        <h3>The winner depends on where you invest</h3>
+        <figure>
+          <a href="../assets/hotpot/location-map.png"><img src="../assets/hotpot/location-map.png" alt="Map of the United States, Japan and Hong Kong: one-time ahead in the U.S. (+17.1%) and Hong Kong (+7.6%); monthly DCA ahead in Japan (&minus;23.7%)." width="1196" height="357" loading="lazy"></a>
+          <figcaption>One-time vs. monthly DCA ending value, same total invested, Jan 2000&ndash;Nov 2026, USD. Investing once won where the market ended well above its start (U.S., Hong Kong) and lost where it stayed low for years (Japan). In local currency: U.S. +17.1%, Japan &minus;19.4%, Hong Kong +7.8%. Source: Wolfram FinancialData; map from Wolfram geographic data.</figcaption>
+        </figure>
+        <p>Over the full period, $1 invested in January 2000 grew to 5.17 times its value in the S&amp;P 500, 2.05 times in the Nikkei 225, and 1.40 times in the Hang Seng, all in US dollars.</p>
+
+        <h3>Held 10 years, investing at once won about 4 times in 5</h3>
+        <p>Share of 10-year windows in which one-time investing beat monthly DCA. We split windows by whether they started in a bull market or a bear market.</p>
+        <div class="chart" role="img" aria-label="Horizontal bar chart: share of 10-year windows in which one-time beat monthly DCA. S&amp;P 500: 84% all, 76% bull start, 95% bear start. Nikkei 225: 78%, 60%, 79%. Hang Seng: 80%, 56%, 89%.">
+          <div class="bar-group"><h4>S&amp;P 500</h4>
+<div class="bar-row"><span class="bar-label">All windows</span><span class="bar-track"><span class="bar o" style="width:84.0%"></span></span><span class="bar-val">84%</span></div><div class="bar-row"><span class="bar-label">Bull-market start</span><span class="bar-track"><span class="bar o" style="width:76.0%"></span></span><span class="bar-val">76%</span></div><div class="bar-row"><span class="bar-label">Bear-market start</span><span class="bar-track"><span class="bar o" style="width:95.0%"></span></span><span class="bar-val">95%</span></div></div><div class="bar-group"><h4>Nikkei 225</h4>
+<div class="bar-row"><span class="bar-label">All windows</span><span class="bar-track"><span class="bar o" style="width:78.0%"></span></span><span class="bar-val">78%</span></div><div class="bar-row"><span class="bar-label">Bull-market start</span><span class="bar-track"><span class="bar o" style="width:60.0%"></span></span><span class="bar-val">60%</span></div><div class="bar-row"><span class="bar-label">Bear-market start</span><span class="bar-track"><span class="bar o" style="width:79.0%"></span></span><span class="bar-val">79%</span></div></div><div class="bar-group"><h4>Hang Seng</h4>
+<div class="bar-row"><span class="bar-label">All windows</span><span class="bar-track"><span class="bar o" style="width:80.0%"></span></span><span class="bar-val">80%</span></div><div class="bar-row"><span class="bar-label">Bull-market start</span><span class="bar-track"><span class="bar o" style="width:56.0%"></span></span><span class="bar-val">56%</span></div><div class="bar-row"><span class="bar-label">Bear-market start</span><span class="bar-track"><span class="bar o" style="width:89.0%"></span></span><span class="bar-val">89%</span></div></div>
+        </div>
+        <p class="note" style="border:0;padding:0;margin-top:0">The bull vs. bear difference was statistically supported for the S&amp;P 500 and the Hang Seng. There was too little data to test it for the Nikkei 225.</p>
+
+        <h3>Longer horizons generally favored investing now</h3>
+        <p>Share of windows in which one-time beat monthly DCA, by holding period. The holding period is 65 minus age, so each point is a different kind of investor.</p>
+        <div class="legend"><span style="--c:#22c55e">S&amp;P 500</span><span style="--c:#38BDF8">Nikkei 225</span><span style="--c:#a78bfa">Hang Seng</span></div>
+        <div class="chart"><svg viewBox="0 0 640 310" role="img" aria-label="Line chart: share of windows where one-time investing beat monthly DCA, by holding period, for the S&amp;P 500, Nikkei 225 and Hang Seng. S&amp;P 500 rises from 71.7% at 1 year to 89.2% at 20 years; Nikkei 225 from 58.8% to 85.5%; Hang Seng from 55.9% to 100%."><line x1="52" x2="620" y1="250.0" y2="250.0" class="g"/><text x="44" y="254.0" class="ax" text-anchor="end">0%</text><line x1="52" x2="620" y1="192.5" y2="192.5" class="g"/><text x="44" y="196.5" class="ax" text-anchor="end">25%</text><line x1="52" x2="620" y1="135.0" y2="135.0" class="g"/><text x="44" y="139.0" class="ax" text-anchor="end">50%</text><line x1="52" x2="620" y1="77.5" y2="77.5" class="g"/><text x="44" y="81.5" class="ax" text-anchor="end">75%</text><line x1="52" x2="620" y1="20.0" y2="20.0" class="g"/><text x="44" y="24.0" class="ax" text-anchor="end">100%</text><line x1="52" x2="620" y1="135.0" y2="135.0" class="coin"/><polyline points="52.0,85.1 194.0,73.6 336.0,79.6 478.0,57.5 620.0,44.8" fill="none" stroke="#22c55e" stroke-width="3" stroke-linejoin="round"/><polyline points="52.0,114.8 194.0,85.8 336.0,78.7 478.0,71.1 620.0,53.3" fill="none" stroke="#38BDF8" stroke-width="3" stroke-linejoin="round"/><polyline points="52.0,121.4 194.0,133.8 336.0,112.7 478.0,66.5 620.0,20.0" fill="none" stroke="#a78bfa" stroke-width="3" stroke-linejoin="round"/><circle cx="52.0" cy="85.1" r="4.5" fill="#22c55e"><title>S&amp;P 500, 1 yr: 71.7%</title></circle><circle cx="194.0" cy="73.6" r="4.5" fill="#22c55e"><title>S&amp;P 500, 3 yr: 76.7%</title></circle><circle cx="336.0" cy="79.6" r="4.5" fill="#22c55e"><title>S&amp;P 500, 5 yr: 74.1%</title></circle><circle cx="478.0" cy="57.5" r="4.5" fill="#22c55e"><title>S&amp;P 500, 10 yr: 83.7%</title></circle><circle cx="620.0" cy="44.8" r="4.5" fill="#22c55e"><title>S&amp;P 500, 20 yr: 89.2%</title></circle><circle cx="52.0" cy="114.8" r="4.5" fill="#38BDF8"><title>Nikkei 225, 1 yr: 58.8%</title></circle><circle cx="194.0" cy="85.8" r="4.5" fill="#38BDF8"><title>Nikkei 225, 3 yr: 71.4%</title></circle><circle cx="336.0" cy="78.7" r="4.5" fill="#38BDF8"><title>Nikkei 225, 5 yr: 74.5%</title></circle><circle cx="478.0" cy="71.1" r="4.5" fill="#38BDF8"><title>Nikkei 225, 10 yr: 77.8%</title></circle><circle cx="620.0" cy="53.3" r="4.5" fill="#38BDF8"><title>Nikkei 225, 20 yr: 85.5%</title></circle><circle cx="52.0" cy="121.4" r="4.5" fill="#a78bfa"><title>Hang Seng, 1 yr: 55.9%</title></circle><circle cx="194.0" cy="133.8" r="4.5" fill="#a78bfa"><title>Hang Seng, 3 yr: 50.5%</title></circle><circle cx="336.0" cy="112.7" r="4.5" fill="#a78bfa"><title>Hang Seng, 5 yr: 59.7%</title></circle><circle cx="478.0" cy="66.5" r="4.5" fill="#a78bfa"><title>Hang Seng, 10 yr: 79.8%</title></circle><circle cx="620.0" cy="20.0" r="4.5" fill="#a78bfa"><title>Hang Seng, 20 yr: 100.0%</title></circle><text x="52.0" y="268" class="ax" text-anchor="middle">1 yr</text><text x="52.0" y="284" class="axs" text-anchor="middle">age 64</text><text x="194.0" y="268" class="ax" text-anchor="middle">3 yr</text><text x="194.0" y="284" class="axs" text-anchor="middle">age 62</text><text x="336.0" y="268" class="ax" text-anchor="middle">5 yr</text><text x="336.0" y="284" class="axs" text-anchor="middle">age 60</text><text x="478.0" y="268" class="ax" text-anchor="middle">10 yr</text><text x="478.0" y="284" class="axs" text-anchor="middle">age 55</text><text x="620.0" y="268" class="ax" text-anchor="middle">20 yr</text><text x="620.0" y="284" class="axs" text-anchor="middle">age 45</text></svg></div>
+        <p class="note" style="border:0;padding:0;margin-top:0">The dashed line marks 50%, a coin flip. The Hang Seng dips to 50.5% at 3 years, so the trend is not one-directional. Alex&rsquo;s 35-year horizon cannot be tested yet, because the data start in 2000.</p>
+
+        <h3>A 12-month spread protects only the first year</h3>
+        <p>Worst loss (lowest value vs. money put in), invest now vs. spread over 12 months. Bars are scaled to the same maximum.</p>
+        <div class="chart" role="img" aria-label="Horizontal bar chart of worst loss in the S&amp;P 500. First 12 months: invest now minus 50.3%, spread minus 37.7%. Whole 10-year windows: invest now minus 54.7%, spread minus 52.6%.">
+          <div class="bar-group"><h4>First 12 months (S&amp;P 500)</h4>
+<div class="bar-row"><span class="bar-label">Invest now</span><span class="bar-track"><span class="bar o" style="width:83.8%"></span></span><span class="bar-val">−50.3%</span></div><div class="bar-row"><span class="bar-label">Spread</span><span class="bar-track"><span class="bar b" style="width:62.8%"></span></span><span class="bar-val">−37.7%</span></div></div><div class="bar-group"><h4>Whole 10-year windows (S&amp;P 500)</h4>
+<div class="bar-row"><span class="bar-label">Invest now</span><span class="bar-track"><span class="bar o" style="width:91.2%"></span></span><span class="bar-val">−54.7%</span></div><div class="bar-row"><span class="bar-label">Spread</span><span class="bar-track"><span class="bar b" style="width:87.7%"></span></span><span class="bar-val">−52.6%</span></div></div>
+        </div>
+        <p class="note" style="border:0;padding:0;margin-top:0">S&amp;P 500 only. First-12-month results for the Nikkei 225 and Hang Seng were not in our summary, so they are not shown.</p>
+
+        <h3>How often you buy barely matters</h3>
+        <div class="callout">Weekly vs. monthly DCA differed by a median of only <b>0.17&ndash;0.24%</b> over 10-year windows.</div>
+
+        <h3>Value averaging gave the highest return, with a cash cost</h3>
+        <div class="callout">Value averaging returned <b>10.60%</b> a year, vs. 9.66% for monthly DCA and 6.31% for one-time (S&amp;P 500, money-weighted). It needed <b>$466,962</b> in cash at its peak, over three times Alex&rsquo;s $140,000.</div>
+      </section>
+
+      <section>
+        <h2>Takeaways for <em>Alex</em></h2>
+        <ol class="rules">
+          <li><strong>Can you sit through a 50% drop? Invest now.</strong> The longest window we could test, 20 years, favored investing now in all three markets: 89.2% of windows in the S&amp;P 500, 85.5% in the Nikkei 225, and 100% in the Hang Seng.</li>
+          <li><strong>Can&rsquo;t? A 12-month spread won&rsquo;t fix it.</strong> Hold less in stocks, or accept the high cost of spreading over many years.</li>
+          <li><strong>Don&rsquo;t sweat weekly vs. monthly.</strong> The real choice is now vs. later.</li>
+        </ol>
+        <p class="note">This is a class analysis of historical results, not a forecast or investment advice.</p>
+      </section>
+
+      <section>
+        <h2>How we <em>checked</em> it</h2>
+        <ul>
+          <li>The notebook ran in Mathematica with no errors. All 33 of 33 checks passed: 4 original checks, 24 additional checks (8 per market), and 5 checks against the instructor&rsquo;s benchmark numbers.</li>
+          <li>A monthly plan computed two ways differed by &minus;0.06%. Closed-form and numerical returns matched at 6.308%.</li>
+          <li>The Hong Kong dollar stayed in its 7.646&ndash;7.925 range.</li>
+          <li>First closing prices matched published sources: S&amp;P 500 1,455.22; Nikkei 225 19,002.86; Hang Seng 17,369.63.</li>
+        </ul>
+        <p><strong>Editorial choice.</strong> The full-period comparison starts in January 2000, near U.S. and Hong Kong market peaks, which favors DCA over the full period. That is why the analysis leads with rolling windows that start in every month.</p>
+        <p><strong>Limits.</strong> Price indexes only (no dividends, except in the sensitivity test). No fees or taxes. Overlapping windows mean only a few independent crashes per market. No 35-year window exists yet. The text view of forum posts is exploratory.</p>
+      </section>
+
+      <section>
+        <h2>My <em>role</em></h2>
+        <p>Team Hot Pot (Annie Luu, Mei-Shiuan Du, Yanxi Liu, Yun-Tse Lee) did this as group work. I framed the business problem and the decision-maker, built the data box, and wrote the executive finding. I also worked on the investment-plan analysis (lump sum, dollar-cost averaging, and value averaging) and the buying-frequency comparison. I designed and presented slides 1&ndash;3 and wrote the README and the tools section of the AI-use disclosure.</p>
+      </section>
+
+      <section>
+        <h2>Credits and <em>sources</em></h2>
+        <ul class="credits">
+          <li><strong>Team:</strong> Annie Luu, Mei-Shiuan Du, Yanxi Liu, Yun-Tse Lee.</li>
+          <li><strong>Instructor helper notebook</strong> (Dr. Fei Du) for the map, value-averaging and insurance code ideas.</li>
+          <li><strong>Data:</strong> Wolfram FinancialData, <a href="https://reference.wolfram.com/language/ref/FinancialData.html">reference.wolfram.com</a>. <strong>Tools:</strong> Wolfram Mathematica (Wolfram Language).</li>
+          <li><strong>Research:</strong> Vanguard Research (2023), &ldquo;Cost averaging: Invest now or temporarily hold your cash?&rdquo; <a href="https://corporate.vanguard.com/content/dam/corp/research/pdf/cost_averaging_invest_now_or_temporarily_hold_your_cash.pdf">PDF</a>. Vanguard found lump-sum investing beat cost averaging about two-thirds of the time, consistent with our 65.5%.</li>
+          <li><strong>Forum excerpts:</strong> Bogleheads discussions, e.g. <a href="https://www.bogleheads.org/forum/viewtopic.php?t=431161">bogleheads.org</a>.</li>
+          <li><strong>AI use:</strong> Claude (Anthropic) and ChatGPT (OpenAI) helped write and review Wolfram Language code and slides. The team ran, checked and verified every result.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">Group project for BDI 513. Historical results only.</div>
+  </footer>
+</body>
+</html>
