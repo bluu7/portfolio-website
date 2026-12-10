@@ -3,17 +3,74 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
+  <title>(Annie) Quan Boi Luu | Portfolio</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; margin: 0; line-height: 1.6; color: #1f2933; }
-    main { max-width: 900px; margin: 0 auto; padding: 2rem 1.25rem; }
-    h1 { font-size: 2rem; margin-bottom: 0.5rem; }
+    :root { --ink: #1f2933; --muted: #52606d; --accent: #0f6b5c; --bg: #fbfaf7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.65; color: var(--ink); background: var(--bg); }
+    header { border-bottom: 1px solid #e4e7eb; background: #fff; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 1.25rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; align-items: center; padding: 1rem 0; }
+    nav .name { font-weight: 700; color: var(--ink); text-decoration: none; }
+    nav a { color: var(--accent); text-decoration: none; }
+    nav a:hover, .links a:hover { text-decoration: underline; }
+    main { padding: 2.5rem 0 3rem; }
+    .photo { display: block; width: 100%; max-width: 260px; height: auto; border-radius: 12px; margin: 0 0 1.5rem; }
+    h1 { font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.15; margin: 0 0 0.25rem; }
+    .tagline { font-size: 1.15rem; color: var(--muted); margin: 0 0 1.5rem; }
+    h2 { font-size: 1.4rem; margin: 2.25rem 0 0.75rem; color: var(--accent); }
+    p { margin: 0 0 1rem; }
+    ul { padding-left: 1.2rem; margin: 0 0 1rem; }
+    li { margin-bottom: 0.4rem; }
+    .links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin-top: 1.5rem; }
+    .links a { color: var(--accent); font-weight: 600; word-break: break-word; }
+    footer { border-top: 1px solid #e4e7eb; color: var(--muted); font-size: 0.9rem; padding: 1.25rem 0; }
   </style>
 </head>
 <body>
-  <main>
-    <h1>Portfolio</h1>
-    <p>Starter page. Replace this with the About section and work items described in AGENTS.md.</p>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="name" href="#top">(Annie) Quan Boi Luu</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <div class="wrap">
+      <section id="about">
+        <img class="photo" src="images/annie.jpg" alt="Annie Luu smiling in glasses and a dark blazer" width="1250" height="1424">
+        <h1>Hi, I'm Annie.</h1>
+        <p class="tagline">Marketing and business analytics, with a people-first approach.</p>
+
+        <p>I'm a people person at heart. I thrive in marketing and events, where I get to bring people together and think about what makes an experience memorable. That same instinct draws me to analytics: understanding what an audience wants, then using data to back it up.</p>
+
+        <h2>Education</h2>
+        <ul>
+          <li><strong>M.S. in Business Analytics</strong>, University of Illinois Urbana-Champaign (current)</li>
+          <li><strong>B.S. in Marketing</strong>, University of Illinois Chicago, with a minor in Business Analytics and concentrations in Digital Marketing and Promotions, and Innovation and Design Thinking</li>
+        </ul>
+
+        <h2>Experience</h2>
+        <p>I spent a year on the Marketing and Special Projects (Events) team at the German American Chamber of Commerce of the Midwest, where I supported the Christkindlmarket, before starting my master's degree.</p>
+
+        <h2>Outside of class</h2>
+        <p>I'm always hunting down new boba and matcha spots and trying new restaurants, which is basically informal market research. When I want to slow down, I build LEGO sets, especially the Architecture and Botanical Garden lines. I enjoy the patience and detail they take, and watching a pile of pieces become something finished.</p>
+
+        <h2>What I'm looking for</h2>
+        <p>I'm looking to grow in a role that blends data with marketing or events.</p>
+
+        <div class="links">
+          <a href="https://www.linkedin.com/in/quan-annie-boi-luu/">LinkedIn</a>
+          <a href="mailto:annieluu1103@gmail.com">annieluu1103@gmail.com</a>
+        </div>
+      </section>
+    </div>
   </main>
+
+  <footer>
+    <div class="wrap">(Annie) Quan Boi Luu</div>
+  </footer>
 </body>
 </html>
