@@ -85,20 +85,27 @@
     .work-card p { margin: 0; color: var(--muted); font-size: .95rem; }
     footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; padding: 1.5rem 0; }
     footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; }
-  </style>
+  
+    h1.pt { font-family:"Fraunces",Georgia,serif; font-weight:400; font-size:clamp(2.2rem,5vw,3rem); line-height:1.05; letter-spacing:-.02em; margin:.5rem 0 1.5rem; }
+    h1.pt em { font-style:italic; color:var(--green); }
+    .page { padding:2.5rem 0 3rem; }
+    .page section { border-top:0; padding:0; }
+    nav a[aria-current="page"] { color:var(--green); font-weight:600; }
+    .explore { display:grid; gap:.9rem; grid-template-columns:1fr; margin:2rem 0 0; padding:0; list-style:none; }
+    @media (min-width:600px) { .explore { grid-template-columns:repeat(2,1fr); } }
+    @media (min-width:880px) { .explore { grid-template-columns:repeat(3,1fr); } }
+    .explore a { display:block; background:#fff; border:1px solid var(--line); border-radius:14px; padding:1.1rem 1.2rem; text-decoration:none; color:var(--ink); height:100%; }
+    .explore a:hover { border-color:var(--green); }
+    .explore b { font-family:"Fraunces",Georgia,serif; font-weight:500; font-size:1.3rem; color:var(--green); display:block; margin-bottom:.25rem; }
+    .explore span { color:var(--muted); font-size:.95rem; }
+</style>
 </head>
 <body>
   <header>
     <div class="wrap">
       <nav>
-        <a class="name" href="#top">(Annie) Quan Boi Luu</a>
-        <ul>
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#work">Work</a></li>
-          <li><a href="#education">Education</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+        <a class="name" href="index.html">(Annie) Quan Boi Luu</a>
+        <ul><li><a href="about.html">About</a></li><li><a href="experience.html">Experience</a></li><li><a href="work.html">Work</a></li><li><a href="education.html">Education</a></li><li><a href="contact.html">Contact</a></li></ul>
       </nav>
     </div>
   </header>
@@ -109,7 +116,7 @@
         <span class="accent" aria-hidden="true"></span>
         <p class="eyebrow">Marketing &middot; Business Analytics &middot; Events</p>
         <h1>Hi, I'm Annie.</h1>
-        <p class="lede">I'm a people person at heart. I thrive in marketing and events, where I get to bring people together and think about what makes an experience memorable. That same instinct draws me to analytics: understanding what an audience wants, then using data to back it up.</p>
+        <p class="lede">I'm a people person at heart. I thrive in marketing and events, where I get to bring people together, and I use data to understand what an audience wants.</p>
         <div class="contact">
           <a class="btn btn-primary" href="mailto:annieluu1103@gmail.com">Email me</a>
           <a class="btn btn-ghost" href="https://www.linkedin.com/in/quan-annie-boi-luu/">LinkedIn</a>
@@ -121,109 +128,15 @@
     </div>
 
     <div class="wrap">
-      <section id="about">
-        <div class="cols">
-          <h2>About <em>me</em></h2>
-          <div>
-            <p>I'm looking to grow in a role that blends data with marketing or events.</p>
-            <p>Outside of class, I'm always hunting down new boba and matcha spots and trying new restaurants, which is basically informal market research. When I want to slow down, I build LEGO sets, especially the Architecture and Botanical Garden lines. I enjoy the patience and detail they take, and watching a pile of pieces become something finished.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="experience">
-        <div class="cols">
-          <h2><em>Experience</em></h2>
-          <div>
-            <h3>Event Marketing, The Christkindlmarket</h3>
-            <p class="meta">German American Events, LLC &middot; Chicago, IL &middot; May 2025 to May 2026</p>
-            <ul class="items">
-              <li>Executed event marketing initiatives, including influencer marketing, video production and editing, social media management, and graphic design, for a brand with a combined social following of about 206K across Instagram, Facebook, and TikTok.</li>
-              <li>Coordinated special events, sponsor activations, and influencer tours. Provided on-site support during market season, including visitor engagement, vendor and sponsor assistance, and venue preparation.</li>
-              <li>Analyzed attendance, engagement, and vendor and sponsor performance data to support post-event reporting and inform future planning.</li>
-              <li>Compiled marketing campaign and event outcome reports for internal stakeholders and leadership.</li>
-            </ul>
-
-            <h3>Student Marketing Assistant, UIC Venues and Events</h3>
-            <p class="meta">University of Illinois Chicago &middot; Chicago, IL &middot; Sept 2024 to May 2025</p>
-            <ul class="items">
-              <li>Managed social media for a 10,000-seat arena, growing engagement 10% through strategic content planning, creation, and performance analysis.</li>
-              <li>Delivered real-time event coverage through photography and video, and developed training documents that standardized marketing department procedures.</li>
-            </ul>
-
-            <h3>Student Manager, Office of Meetings and Conferences</h3>
-            <p class="meta">University of Illinois Chicago &middot; Chicago, IL &middot; Mar 2024 to May 2025</p>
-            <ul class="items">
-              <li>Booked 15+ event requests daily for student organizations, maintaining accurate schedules and processing and tracking payments with the finance team.</li>
-              <li>Evaluated student staff performance and conducted training sessions for new and current employees to ensure operational excellence.</li>
-            </ul>
-
-            <h3>Student Usher, Office of Meetings and Conferences</h3>
-            <p class="meta">University of Illinois Chicago &middot; Chicago, IL &middot; Jul 2022 to Mar 2024</p>
-            <ul class="items">
-              <li>Provided customer service and coordinated on-site event needs (AV, set-up, and catering) for events in the Student Center East and West facilities.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section id="work">
-        <div class="cols">
-          <h2>Selected <em>work</em></h2>
-          <div>
-            <a class="work-card" href="projects/hot-pot-investing.html">
-              <img src="assets/hotpot/hero-slide.webp" alt="Title slide: Invest $140,000 Now, or Spread It Out? Our answer: spreading out is insurance, and 12 months of it buys very little protection." width="1852" height="1050" loading="lazy">
-              <div class="body">
-                <h3>Invest $140,000 Now, or Spread It Out?</h3>
-                <p>Lump-sum vs. dollar-cost averaging in the U.S., Japan and Hong Kong, 2000&ndash;2026. Group project.</p>
-              </div>
-            </a>
-            <a class="work-card" href="projects/badm-554-data-warehouse.html" style="margin-top:1.25rem">
-              <img src="assets/badm554/star-schema.svg" alt="Star-schema diagram with fact_bachelors at the center and four dimension tables" width="760" height="430" loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#2a1b15">
-              <div class="body">
-                <h3>Higher-Education Data Warehouse</h3>
-                <p>A star-schema warehouse in DuckDB for BADM 554, combining four federal and census data sources. Group project.</p>
-              </div>
-            </a>
-            <a class="work-card" href="projects/grocery-pricing-strategy.html" style="margin-top:1.25rem">
-              <img src="assets/grocery/thumbnail.svg" alt="Illustration of the price-gap zones used in a grocery pricing project" width="640" height="360" loading="lazy" style="aspect-ratio:auto;object-fit:contain">
-              <div class="body">
-                <h3>Private-Label Pricing Strategy for a Grocery Wholesaler</h3>
-                <p>A BADM 550 team consulting project on store-brand pricing and supplier cost pass-through for a client. Confidential data.</p>
-              </div>
-            </a>
-            <a class="work-card" href="projects/christkindlmarket-pins.html" style="margin-top:1.25rem">
-              <img src="assets/christkindl/pins-2025.jpg" alt="The 2025 Christkindlmarket Aurora pin, a red enamel heart with a pretzel, a hot chocolate, and the market booth" width="1600" height="1219" loading="lazy">
-              <div class="body">
-                <h3>Christkindlmarket Pin Designs, 2025 and 2026</h3>
-                <p>Collectible enamel pins I designed for the Christkindlmarket in Chicago, including the 2025 Aurora pin.</p>
-              </div>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section id="education">
-        <div class="cols">
-          <h2>Edu<em>cation</em></h2>
-          <ul class="edu">
-            <li><strong>M.S. in Business Analytics</strong>University of Illinois Urbana-Champaign &middot; Expected December 2027</li>
-            <li><strong>B.S. in Marketing</strong>University of Illinois Chicago &middot; Minor in Business Analytics &middot; Concentrations in Digital Marketing and Promotions, and Innovation and Design Thinking &middot; 2021 to 2025</li>
-          </ul>
-        </div>
-      </section>
-
-      <section id="contact">
-        <div class="cols">
-          <h2>Let&rsquo;s <em>connect</em></h2>
-          <div>
-            <p>Want to talk about a role that blends data with marketing or events? I'd love to hear from you.</p>
-            <div class="contact">
-              <a class="btn btn-primary" href="mailto:annieluu1103@gmail.com">annieluu1103@gmail.com</a>
-              <a class="btn btn-ghost" href="https://www.linkedin.com/in/quan-annie-boi-luu/">LinkedIn profile</a>
-            </div>
-          </div>
-        </div>
+      <section style="border-top:1px solid var(--line);padding:2.5rem 0 3rem">
+        <h2>Explore my <em>portfolio</em></h2>
+        <ul class="explore">
+          <li><a href="about.html"><b>About</b><span>Who I am, what I'm studying, and what I'm looking for.</span></a></li>
+          <li><a href="experience.html"><b>Experience</b><span>Event marketing, UIC roles, and the events I've worked on.</span></a></li>
+          <li><a href="work.html"><b>Work</b><span>Projects in analytics, data, design, and events.</span></a></li>
+          <li><a href="education.html"><b>Education</b><span>My degrees and concentrations.</span></a></li>
+          <li><a href="contact.html"><b>Contact</b><span>How to reach me by email or LinkedIn.</span></a></li>
+        </ul>
       </section>
     </div>
   </main>
