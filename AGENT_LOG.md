@@ -6,3 +6,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 |------|-----------------|------|---------------------------------|--------------|
 | 2026-12-10 | Claude Code on the web, Haiku 5.5 | Draft About section from owner's bio and contact info | Branch add-about-section (pull request not yet opened) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-10 | Claude Code on the web, Haiku 5.5 | Build Hot Pot project page (figures, charts, card on home page) from the project notes | Branch project-hot-pot (pull request not yet opened) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-10 | Claude Code on the web, Haiku 5.5 | Build BADM 554 data warehouse project page with star-schema diagrams | Branch badm-554-warehouse (pull request not yet opened) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
