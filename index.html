@@ -77,6 +77,12 @@
     .btn-ghost:hover { background: var(--ink); color: var(--cream); }
     .accent { display: inline-block; width: 2.5rem; height: 0.35rem; background: var(--amber); border-radius: 2px; margin-bottom: 1rem; }
 
+    .work-card { display: block; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; text-decoration: none; color: var(--ink); }
+    .work-card:hover { border-color: var(--green); }
+    .work-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: #fff; }
+    .work-card .body { padding: 1rem 1.1rem 1.2rem; }
+    .work-card h3 { margin: 0 0 .35rem; }
+    .work-card p { margin: 0; color: var(--muted); font-size: .95rem; }
     footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; padding: 1.5rem 0; }
     footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem; }
   </style>
@@ -89,6 +95,7 @@
         <ul>
           <li><a href="#about">About</a></li>
           <li><a href="#experience">Experience</a></li>
+          <li><a href="#work">Work</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
@@ -156,6 +163,21 @@
             <ul class="items">
               <li>Provided customer service and coordinated on-site event needs (AV, set-up, and catering) for events in the Student Center East and West facilities.</li>
             </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="work">
+        <div class="cols">
+          <h2>Selected <em>work</em></h2>
+          <div>
+            <a class="work-card" href="projects/hot-pot-investing.html">
+              <img src="assets/hotpot/insurance-answer.png" alt="Two bar charts comparing worst losses for investing now and spreading out" width="1600" height="531" loading="lazy">
+              <div class="body">
+                <h3>Invest $140,000 Now, or Spread It Out?</h3>
+                <p>Lump-sum vs. dollar-cost averaging in the U.S., Japan and Hong Kong, 2000&ndash;2026. Group project.</p>
+              </div>
+            </a>
           </div>
         </div>
       </section>
