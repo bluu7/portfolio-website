@@ -5,3 +5,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 | Date | Agent and model | Task | Result (commit or pull request) | Session link |
 |------|-----------------|------|---------------------------------|--------------|
 | 2026-12-10 | Claude Code on the web, Haiku 5.5 | Draft About section from owner's bio and contact info | Branch add-about-section (pull request not yet opened) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-10 | Claude Code on the web, Haiku 5.5 | Build Hot Pot project page (figures, charts, card on home page) from the project notes | Branch project-hot-pot (pull request not yet opened) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
