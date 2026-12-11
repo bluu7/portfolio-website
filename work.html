@@ -81,6 +81,9 @@
     .accent { display: inline-block; width: 2.5rem; height: 0.35rem; background: var(--amber); border-radius: 2px; margin-bottom: 1rem; }
 
     .work-card { display: block; background: #fff; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; text-decoration: none; color: var(--ink); }
+.work-grid { display: grid; gap: 1.25rem; grid-template-columns: 1fr; }
+    @media (min-width: 600px) { .work-grid { grid-template-columns: repeat(2, 1fr); } }
+    .work-grid .work-card { height: 100%; }
     .work-card:hover { border-color: var(--green); }
     .work-card img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; background: #f4f1ec; }
     .work-card .body { padding: 1rem 1.1rem 1.2rem; }
@@ -131,7 +134,7 @@
       <section>
         <h1 class="pt">Selected <em>work</em></h1>
 
-          <div>
+          <div class="work-grid">
             <a class="work-card" href="projects/hot-pot-investing.html">
               <img src="assets/hotpot/hero-slide.webp" alt="Title slide: Invest $140,000 Now, or Spread It Out? Our answer: spreading out is insurance, and 12 months of it buys very little protection." width="1852" height="1050" loading="lazy">
               <div class="body">
@@ -139,56 +142,56 @@
                 <p>Lump-sum vs. dollar-cost averaging in the U.S., Japan and Hong Kong, 2000&ndash;2026. Group project.</p>
               </div>
             </a>
-            <a class="work-card" href="projects/badm-554-data-warehouse.html" style="margin-top:1.25rem">
+            <a class="work-card" href="projects/badm-554-data-warehouse.html">
               <img src="assets/badm554/star-schema.svg" alt="Star-schema diagram with fact_bachelors at the center and four dimension tables" width="760" height="430" loading="lazy">
               <div class="body">
                 <h3>Higher-Education Data Warehouse</h3>
                 <p>A star-schema warehouse in DuckDB for BADM 554, combining four federal and census data sources. Group project.</p>
               </div>
             </a>
-            <a class="work-card" href="projects/grocery-pricing-strategy.html" style="margin-top:1.25rem">
+            <a class="work-card" href="projects/grocery-pricing-strategy.html">
               <img src="assets/grocery/thumbnail.svg" alt="Illustration of the price-gap zones used in a grocery pricing project" width="640" height="360" loading="lazy">
               <div class="body">
                 <h3>Private-Label Pricing Strategy for a Grocery Wholesaler</h3>
                 <p>A BADM 550 team consulting project on store-brand pricing and supplier cost pass-through for a client. Confidential data.</p>
               </div>
             </a>
-            <a class="work-card" href="projects/christkindlmarket-pins.html" style="margin-top:1.25rem">
+            <a class="work-card" href="projects/christkindlmarket-pins.html">
               <img src="assets/christkindl/pins-2025.jpg" alt="The 2025 Christkindlmarket Aurora pin, a red enamel heart with a pretzel, a hot chocolate, and the market booth" width="1600" height="1219" loading="lazy">
               <div class="body">
                 <h3>Christkindlmarket Pin Designs, 2025 and 2026</h3>
                 <p>Collectible enamel pins I designed for the Christkindlmarket in Chicago, including the 2025 Aurora pin.</p>
               </div>
             </a>
-            <a class="work-card" href="projects/instagram-food-drink-vlogs.html" style="margin-top:1.25rem">
+            <a class="work-card" href="projects/instagram-food-drink-vlogs.html">
               <img src="assets/instagram/vlogs-three.jpg" alt="Three Instagram vlog title cards: Gong cha in South Loop with a bubble tea, Food Crawl in Chinatown Chicago, and Mario's Italian Lemonade in Little Italy with a pink lemonade." width="1600" height="706" loading="lazy">
               <div class="body">
                 <h3>Food and Drink Vlogs on Instagram</h3>
                 <p>I post short vlogs about new drinks, food, and places I try, including food crawls like this one in Chinatown, Chicago. Shared on Instagram at @_itsannieway_.</p>
               </div>
             </a>
-            <a class="work-card" href="projects/aacc-taste-of-vietnam.html" style="margin-top:1.25rem">
+            <a class="work-card" href="projects/aacc-taste-of-vietnam.html">
               <img src="assets/aacc/taste-of-vietnam.jpg" alt="Event poster for A Taste of Vietnam, a Graduate Student Network event hosted by the Asian American Cultural Center, with illustrated lanterns and spring rolls" width="1600" height="898" loading="lazy">
               <div class="body">
                 <h3>A Taste of Vietnam: Event Planning for AANHPI Graduate Students</h3>
                 <p>I create, run, and lead social and cultural events with the Asian American Cultural Center for Asian American, Native Hawaiian, and Pacific Islander graduate students, from the first idea and budget through marketing and on-site management. For A Taste of Vietnam, I introduced Vietnam and its cuisine, then students made their own spring rolls. Over 40 students attended, and many asked for more events like it.</p>
               </div>
             </a>
-            <a class="work-card" href="projects/christkindlmarket-social-media.html" style="margin-top:1.25rem">
+            <a class="work-card" href="projects/christkindlmarket-social-media.html">
               <img src="assets/christkindl/30-years-memories.jpg" alt="Two campaign covers for 30 Years of Memories: Part 2 on the left and Part 1 on the right, each with a snow globe showing the Christkindlmarket booths on a green background." width="1082" height="592" loading="lazy">
               <div class="body">
                 <h3>Christkindlmarket Social Media and Websites, 2025 Season</h3>
                 <p>I worked on the social media and websites for the Christkindlmarket in Chicago during the 2025 season. Across the market's social channels, the work reached over 30K followers and more than 3 million views and engagement. One campaign, 30 Years of Memories, alone generated more than 50,000 views and engagement.</p>
               </div>
             </a>
-            <a class="work-card" href="projects/college-town-home-sales.html" style="margin-top:1.25rem">
+                        <div class="work-card">
               <img src="assets/college-town/college-town-illustration.jpg" alt="Illustration of a college town: a row of colorful houses with porches and a brick academic building with a clock tower, with autumn trees in front." width="1082" height="528" loading="lazy">
               <div class="body">
                 <h3>College-Town Home Sales: Analysis Website</h3>
                 <p>A public website built with a coding agent from a dataset of 35,442 home sales near 11 university campuses across 18 cities and towns in 11 states. The project had two parts: setting up the site, then answering business questions about prices, days on market, and property tax with charts and interactive filters.</p>
-                <p style="margin-top:.6rem"><a href="https://bluu7.github.io/College-Town-Home-Sales/">Part 1: Setup</a> &middot; <a href="https://bluu7.github.io/College-Town-Home-Sales-Part-2/">Part 2: Final project</a></p>
+                <p style="margin-top:.6rem"><a href="projects/college-town-home-sales.html">Project details</a> &middot; <a href="https://bluu7.github.io/College-Town-Home-Sales/">Part 1: Setup</a> &middot; <a href="https://bluu7.github.io/College-Town-Home-Sales-Part-2/">Part 2: Final project</a></p>
               </div>
-            </a>
+            </div>
           </div>
       </section>
     </div>
