@@ -31,3 +31,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 | 2026-12-11 | Claude Code on the web, Haiku 5.5 | Remove footer credit line; lighter grey menu hover with dark text; re-export banner at 2x | Branch nav-hover-fix (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-11 | Claude Code on the web, Haiku 5.5 | Add VTV24 fun fact to About page | Branch about-fun-fact (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-11 | Claude Code on the web, Haiku 5.5 | Link About fun fact to the VTV video | Branch about-vtv-link (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-11 | Claude Code on the web, Haiku 5.5 | Reword About fun fact | Branch about-fun-fact-reword (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
