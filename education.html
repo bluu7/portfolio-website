@@ -102,6 +102,8 @@
     .explore b { font-family:"Fraunces",Georgia,serif; font-weight:500; font-size:1.3rem; color:var(--green); display:block; margin-bottom:.25rem; }
     .explore span { color:var(--muted); font-size:.95rem; }
     .page-hero { margin: 0; }
+    .page-hero img.banner-card { height: clamp(160px, 22vw, 300px); }
+    @media (max-width: 600px) { .page-hero img.banner-card { height: auto; } }
     .page-hero img { display: block; width: 100%; height: clamp(160px, 22vw, 300px); object-fit: cover; background: #9EAF74; }
     .edu-grid { display: grid; gap: 2rem; grid-template-columns: 1fr; margin-top: 1.5rem; }
     @media (min-width: 760px) { .edu-grid { grid-template-columns: 1fr 1fr; } }
@@ -120,7 +122,7 @@
     </div>
   </header>
 
-  <figure class="page-hero"><img src="assets/education/chicago-lakefront.webp" alt="Chicago lakefront skyline at sunset, with the lake in the foreground" style="object-position:center 45%" width="1440" height="764"></figure>
+  <figure class="page-hero"><img class="banner-card" src="assets/shared/about-banner.webp" alt="Annie Luu, with her email address and LinkedIn profile, over a faded Chicago skyline" style="object-position:center" width="1600" height="352"></figure>
 
   <main class="page">
     <div class="wrap">
