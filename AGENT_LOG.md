@@ -32,3 +32,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 | 2026-12-11 | Claude Code on the web, Haiku 5.5 | Add VTV24 fun fact to About page | Branch about-fun-fact (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-11 | Claude Code on the web, Haiku 5.5 | Link About fun fact to the VTV video | Branch about-vtv-link (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-11 | Claude Code on the web, Haiku 5.5 | Reword About fun fact | Branch about-fun-fact-reword (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-11 | Claude Code on the web, Haiku 5.5 | Replace section page banner with 2000px version | Branch banner-2000 (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
