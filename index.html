@@ -146,6 +146,10 @@
     .timeline .year { display: block; font-family: var(--mono); font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--green); }
     .timeline b { display: block; font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 1.25rem; margin: .2rem 0; }
     .timeline p { margin: 0; color: var(--muted); }
+    .timeline li.current::before { background: var(--ink); box-shadow: 0 0 0 0 rgba(91,120,86,.55); animation: pin-pulse 2s ease-out infinite; }
+    .now-tag { display: inline-block; margin-left: .4rem; padding: .05rem .5rem; border-radius: 999px; background: var(--green); color: var(--cream); font-size: .7rem; letter-spacing: .08em; }
+    @keyframes pin-pulse { 0% { box-shadow: 0 0 0 0 rgba(91,120,86,.55); } 70% { box-shadow: 0 0 0 12px rgba(91,120,86,0); } 100% { box-shadow: 0 0 0 0 rgba(91,120,86,0); } }
+    @media (prefers-reduced-motion: reduce) { .timeline li.current::before { animation: none; } }
 </style>
 </head>
 <body>
@@ -212,7 +216,7 @@
           <li><span class="year">2017–2021</span><b>High school diploma</b><p>Completed high school while building the foundation for my studies in the US.</p></li>
           <li><span class="year">2021–2025</span><b>BA in Marketing, UIC</b><p>Studied marketing at the University of Illinois Chicago while working as a Student Usher, Student Manager, and Student Marketing Assistant.</p></li>
           <li><span class="year">2025–2026</span><b>German American Events, LLC, Event Marketing</b><p>Joined the Event Marketing team at German American Events, LLC, working on the Christkindlmarket in Chicago.</p></li>
-          <li><span class="year">2026</span><b>MS in Business Analytics, UIUC</b><p>Started my Master of Science in Business Analytics at the University of Illinois Urbana-Champaign.</p></li>
+          <li class="current"><span class="year">2026 <span class="now-tag">Now</span></span><b>MS in Business Analytics, UIUC</b><p>Currently pursuing my Master of Science in Business Analytics at the University of Illinois Urbana-Champaign.</p></li>
           <li><span class="year">Next</span><b>Marketing and events, with analytics</b><p>Looking for a role that blends campaign and event work with data analysis.</p></li>
         </ol>
       </div>
