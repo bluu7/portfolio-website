@@ -35,3 +35,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 | 2026-12-11 | Claude Code on the web, Haiku 5.5 | Replace section page banner with 2000px version | Branch banner-2000 (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-11 | Claude Code on the web, Haiku 5.5 | Replace home page skyline with 2000px version | Branch hcmc-hires (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Keep phone menu on one line | Branch phone-nav-one-line (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-14 | Claude Code on the web, Haiku 5.5 | Update About page text | Branch about-text-update (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
