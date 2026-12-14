@@ -141,11 +141,15 @@
 
       <section class="fun-fact">
         <h2>Fun <em>fact</em> generator</h2>
-        <figure style="max-width:420px;margin:1.75rem 0 1.25rem">
-          <img src="assets/about/vtv-segment.webp" alt="Screenshot of a VTV24 news video about the Christkindlmarkets in Chicagoland, showing vendors at a market booth in winter hats." width="1120" height="2000" loading="lazy" style="display:block;width:240px;max-width:100%;height:auto;border-radius:12px;border:1px solid #CFC9BE">
-          <figcaption style="font-size:.88rem;color:#4F6B6C;margin-top:.5rem">Screenshot from the <a href="https://vtv.vn/video/cho-giang-sinh-o-chicago-my-108683312.htm" target="_blank" rel="noopener">VTV24 segment</a> about the Christkindlmarkets in Chicagoland.</figcaption>
-        </figure>
-        <p>I somehow ended up on Vietnam&rsquo;s national news. My aunt was watching TV, thought she recognized me, and asked my dad. They looked it up, and there I was in a VTV24 segment about the Christkindlmarkets in Chicagoland (Downtown Chicago, Aurora, and Wrigleyville), where I worked. <a href="https://vtv.vn/video/cho-giang-sinh-o-chicago-my-108683312.htm" target="_blank" rel="noopener">Watch the segment on VTV</a>.</p>
+        <div class="vtv-row">
+          <figure class="vtv-fig" style="margin:0">
+            <img src="assets/about/vtv-segment.webp" alt="Screenshot of a VTV24 news video about the Christkindlmarkets in Chicagoland, showing vendors at a market booth in winter hats." width="1120" height="2000" loading="lazy" style="display:block;width:240px;max-width:100%;height:auto;border-radius:12px;border:1px solid #CFC9BE">
+            <figcaption style="font-size:.88rem;color:#4F6B6C;margin-top:.5rem">Screenshot from the <a href="https://vtv.vn/video/cho-giang-sinh-o-chicago-my-108683312.htm" target="_blank" rel="noopener">VTV24 segment</a> about the Christkindlmarkets in Chicagoland.</figcaption>
+          </figure>
+          <div class="vtv-copy">
+          <p class="vtv-text">I somehow ended up on Vietnam&rsquo;s national news. My aunt was watching TV, thought she recognized me, and asked my dad. They looked it up, and there I was in a VTV24 segment about the Christkindlmarkets in Chicagoland (Downtown Chicago, Aurora, and Wrigleyville), where I worked. <a href="https://vtv.vn/video/cho-giang-sinh-o-chicago-my-108683312.htm" target="_blank" rel="noopener">Watch the segment on VTV</a>.</p>
+          </div>
+        </div>
         <p>Press the button for a random fun fact.</p>
         <button type="button" class="fact-btn" id="fact-btn">Show me a fact</button>
         <p class="fact-out" id="fact-out" aria-live="polite"></p>
@@ -154,6 +158,12 @@
   </main>
   <style>
     .fun-fact { margin-top:2.5rem; }
+    .vtv-row { display:flex; flex-wrap:wrap; gap:1.5rem; align-items:flex-start; margin:1.75rem 0 1.25rem; }
+    .vtv-fig { flex:0 0 240px; max-width:100%; }
+    .vtv-fig figcaption { font-size:.88rem; color:#4F6B6C; margin-top:.5rem; }
+    @media (min-width:700px) { .vtv-fig figcaption { width:320px; max-width:none; } }
+    .vtv-copy { flex:1 1 280px; min-width:0; }
+    .vtv-copy p { margin:0; }
     .fact-btn { font:inherit; font-weight:600; background:#394831; color:#ECE8E5; border:0; border-radius:999px; padding:.7rem 1.3rem; cursor:pointer; transition:background .2s ease, transform .2s ease; }
     .fact-btn:hover, .fact-btn:focus-visible { background:#5B7856; transform:translateY(-1px); }
     .fact-out { min-height:3.5rem; margin-top:1rem; padding:1rem 1.2rem; border-left:4px solid #5B7856; background:#fff; border-radius:8px; opacity:0; transition:opacity .4s ease; }
