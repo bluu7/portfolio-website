@@ -64,3 +64,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Replace About page fun facts with new list; move Fun fact paragraph into fun fact section | Branch fun-more (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Add plays and musicals fun fact to About page | Branch play-fact (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Final check: update VTV screenshot wording to Chicagoland | Branch final-check (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-14 | Claude Code on the web, Haiku 5.5 | Add Part 1 and Part 2 site screenshots to College-Town project page | Branch ct-shots (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
