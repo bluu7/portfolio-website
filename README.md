@@ -1,6 +1,6 @@
 # Portfolio Website
 
-A personal portfolio website for (Annie) Quan Boi Luu, built with a coding agent (Claude Code on the web, Haiku 5.5).
+A personal portfolio website for (Annie) Quan Boi Luu, built with a coding agent. See `AGENT_LOG.md` for the agents and models used.
 
 Live site: https://bluu7.github.io/portfolio-website/
 
