@@ -39,3 +39,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Make What I do tiles general and link to Work page | Branch what-i-do-general (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Simplify footer to name and email on main pages | Branch footer-simple (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Email links open a new Gmail message to Annie | Branch email-compose (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-14 | Claude Code on the web, Haiku 5.5 | Add My path timeline to home page | Branch home-timeline (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
