@@ -139,6 +139,13 @@
     header nav ul a { display: inline-block; padding: .35rem .7rem; border-radius: 999px; }
     header nav a:hover, header nav a:focus-visible, header nav a:active { background: #C4C9BF; color: var(--ink); }
     @media (max-width: 600px) { header nav ul { flex-wrap: nowrap; gap: .5rem; font-size: .68rem; letter-spacing: 0; } header nav ul a { padding: .35rem .4rem; } }
+    .timeline { list-style: none; margin: 2rem 0 0; padding: 0; max-width: 40rem; }
+    .timeline li { position: relative; padding: 0 0 1.75rem 1.75rem; border-left: 2px solid var(--line); }
+    .timeline li:last-child { border-left-color: transparent; padding-bottom: 0; }
+    .timeline li::before { content: ""; position: absolute; left: -7px; top: .35rem; width: 12px; height: 12px; border-radius: 50%; background: var(--green); }
+    .timeline .year { display: block; font-family: var(--mono); font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; color: var(--green); }
+    .timeline b { display: block; font-family: "Fraunces", Georgia, serif; font-weight: 500; font-size: 1.25rem; margin: .2rem 0; }
+    .timeline p { margin: 0; color: var(--muted); }
 </style>
 </head>
 <body>
@@ -193,6 +200,21 @@
           <p>Event marketing for the Christkindlmarket, and student roles at UIC Venues and Events, where I managed social media for a 10,000-seat arena and booked event requests for student organizations.</p>
           <a class="link-arrow" href="experience.html">See my experience &rarr;</a>
         </div>
+      </div>
+    </section>
+
+    <section class="band alt">
+      <div class="wrap">
+        <h2>My <em>path</em></h2>
+        <p>From studying abroad to where I'm headed next.</p>
+        <ol class="timeline">
+          <li><span class="year">2016</span><b>Moving to California</b><p>I moved from Vietnam to the US to start my study abroad journey in California.</p></li>
+          <li><span class="year">2017–2021</span><b>High school diploma</b><p>Completed high school while building the foundation for my studies in the US.</p></li>
+          <li><span class="year">2021–2025</span><b>BA in Marketing, UIC</b><p>Studied marketing at the University of Illinois Chicago while working as a Student Usher, Student Manager, and Student Marketing Assistant.</p></li>
+          <li><span class="year">2025–2026</span><b>Christkindlmarket, Event Marketing</b><p>Joined the Event Marketing team for the Christkindlmarket in Chicago.</p></li>
+          <li><span class="year">2026</span><b>MS in Business Analytics, UIUC</b><p>Started my Master of Science in Business Analytics at the University of Illinois Urbana-Champaign.</p></li>
+          <li><span class="year">Next</span><b>Marketing and events, with analytics</b><p>Looking for a role that blends campaign and event work with data analysis.</p></li>
+        </ol>
       </div>
     </section>
 
