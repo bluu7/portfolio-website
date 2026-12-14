@@ -174,13 +174,25 @@
       ];
       var btn = document.getElementById('fact-btn');
       var out = document.getElementById('fact-out');
+      var bag = [];
       var last = -1;
+      function shuffle(arr) {
+        for (var i = arr.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = arr[i]; arr[i] = arr[j]; arr[j] = t;
+        }
+        return arr;
+      }
+      function refill() {
+        bag = shuffle(facts.map(function (_, i) { return i; }));
+        // Avoid showing the same fact twice in a row across rounds.
+        if (bag.length > 1 && bag[0] === last) { var t = bag[0]; bag[0] = bag[bag.length - 1]; bag[bag.length - 1] = t; }
+      }
       btn.addEventListener('click', function () {
-        var i;
-        do { i = Math.floor(Math.random() * facts.length); } while (facts.length > 1 && i === last);
-        last = i;
+        if (bag.length === 0) refill();
+        last = bag.shift();
         out.classList.remove('show');
-        out.textContent = facts[i];
+        out.textContent = facts[last];
         void out.offsetWidth;
         out.classList.add('show');
       });
