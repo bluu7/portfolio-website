@@ -60,3 +60,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Add Fun fact generator to About page, with facts taken from the page text | Branch fun-facts (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Add VTV24 segment screenshot to About page fun fact section | Branch vtv-pic (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Add VTV24 fun fact text to About page fun fact section | Branch vtv-text (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-14 | Claude Code on the web, Haiku 5.5 | Reduce size of VTV screenshot in About page fun fact section | Branch vtv-small (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
