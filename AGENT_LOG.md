@@ -66,3 +66,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Final check: update VTV screenshot wording to Chicagoland | Branch final-check (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Add Part 1 and Part 2 site screenshots to College-Town project page | Branch ct-shots (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Update study abroad fun fact wording on About page | Branch study-abroad (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-14 | Claude Code on the web, Haiku 5.5 | Change Dubai to United Arab Emirates in About page travel fact | Branch dubai-uae (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
