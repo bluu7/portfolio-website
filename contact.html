@@ -113,6 +113,12 @@
     header nav ul a { display: inline-block; padding: .35rem .7rem; border-radius: 999px; }
     header nav a:hover, header nav a:focus-visible, header nav a:active { background: #C4C9BF; color: var(--ink); }
     @media (max-width: 600px) { header nav ul { flex-wrap: nowrap; gap: .5rem; font-size: .68rem; letter-spacing: 0; } header nav ul a { padding: .35rem .4rem; } }
+    .connect-card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:2rem 1.5rem; text-align:center; }
+    .connect-card h2 { font-family:"Fraunces",Georgia,serif; font-weight:400; font-size:clamp(1.8rem,4vw,2.4rem); margin:0 0 .75rem; }
+    .connect-card h2 em { color:var(--green); }
+    .connect-card p { color:var(--muted); max-width:34rem; margin:0 auto 1.5rem; }
+    .connect-email { display:inline-block; font-family:"Fraunces",Georgia,serif; font-size:clamp(1.3rem,3.5vw,1.8rem); color:var(--ink); text-decoration:underline; text-underline-offset:6px; margin-bottom:1.5rem; word-break:break-word; }
+    .connect-email:hover { color:var(--green); }
 </style>
 </head>
 <body>
@@ -132,12 +138,11 @@
       <section>
         <h1 class="pt">Let&rsquo;s <em>connect</em></h1>
 
-          <div>
-            <p>Want to talk about a role that blends data with marketing or events? I'd love to hear from you.</p>
-            <div class="contact">
-              <a class="btn btn-primary" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=annieluu1103@gmail.com" target="_blank" rel="noopener">annieluu1103@gmail.com</a>
-              <a class="btn btn-ghost" href="https://www.linkedin.com/in/quan-annie-boi-luu/">LinkedIn profile</a>
-            </div>
+          <div class="connect-card">
+            <h2>Let&rsquo;s <em>connect</em></h2>
+            <p>I&rsquo;m open to internship and full-time opportunities in marketing, events, and analytics. The best way to reach me is by email, or connect with me on LinkedIn.</p>
+            <a class="connect-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=annieluu1103@gmail.com" target="_blank" rel="noopener">annieluu1103@gmail.com</a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/quan-annie-boi-luu/">Connect on LinkedIn</a>
           </div>
       </section>
     </div>
