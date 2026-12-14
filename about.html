@@ -139,8 +139,47 @@
             <p>Outside of class, I'm always hunting down new boba and matcha spots and trying new restaurants, which is basically informal market research. When I want to slow down, I build LEGO sets, especially the Architecture and Botanical Garden lines. I love the patience and detail they take, and watching a pile of pieces become something finished. I also love to travel and learn from other cultures.</p>
           </div>
       </section>
+
+      <section class="fun-fact">
+        <h2>Fun <em>fact</em> generator</h2>
+        <p>Press the button for a random fact from this page.</p>
+        <button type="button" class="fact-btn" id="fact-btn">Show me a fact</button>
+        <p class="fact-out" id="fact-out" aria-live="polite"></p>
+      </section>
     </div>
   </main>
+  <style>
+    .fun-fact { margin-top:2.5rem; }
+    .fact-btn { font:inherit; font-weight:600; background:#394831; color:#ECE8E5; border:0; border-radius:999px; padding:.7rem 1.3rem; cursor:pointer; transition:background .2s ease, transform .2s ease; }
+    .fact-btn:hover, .fact-btn:focus-visible { background:#5B7856; transform:translateY(-1px); }
+    .fact-out { min-height:3.5rem; margin-top:1rem; padding:1rem 1.2rem; border-left:4px solid #5B7856; background:#fff; border-radius:8px; opacity:0; transition:opacity .4s ease; }
+    .fact-out.show { opacity:1; }
+  </style>
+  <script>
+    (function () {
+      var facts = [
+        'I have run social media for a 10,000-seat arena at UIC Venues & Events.',
+        'The Christkindlmarket I worked on is one of the world\'s largest holiday markets outside of Germany.',
+        'A Vietnamese TV news segment about the Chicago Christkindlmarket featured me, and my aunt spotted me on TV.',
+        'I build LEGO sets, especially the Architecture and Botanical Garden lines.',
+        'I\'m always hunting down new boba and matcha spots.',
+        'I\'m originally from Ho Chi Minh City, Vietnam, and moved to California in 2016.',
+        'I am working toward a Master of Science in Business Analytics at UIUC, graduating December 2027.'
+      ];
+      var btn = document.getElementById('fact-btn');
+      var out = document.getElementById('fact-out');
+      var last = -1;
+      btn.addEventListener('click', function () {
+        var i;
+        do { i = Math.floor(Math.random() * facts.length); } while (facts.length > 1 && i === last);
+        last = i;
+        out.classList.remove('show');
+        out.textContent = facts[i];
+        void out.offsetWidth;
+        out.classList.add('show');
+      });
+    })();
+  </script>
 
   <footer>
     <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1rem">
