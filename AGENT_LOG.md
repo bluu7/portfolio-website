@@ -71,3 +71,4 @@ Record each coding-agent session here: the date, the agent and model used, what 
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Remove stray pin-designs footer line from five project pages | Branch footer-remove (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Fix fun fact screenshot spacing under heading and widen caption | Branch fact-layout (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
 | 2026-12-14 | Claude Code on the web, Haiku 5.5 | Place VTV fun fact paragraph beside the screenshot on About page | Branch vtv-side (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
+| 2026-12-16 | Claude Code on the web, Haiku 5.5 | Add data findings to College-Town project page from the Part 2 site numbers | Branch ct-findings (merged via pull request) | https://claude.ai/code/session_01CBmJSEtJ4QX5fFa9oThKMM |
